@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Hamster Tap - Premium Tap-to-Earn</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Outfit:wght@500;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <h1 class="splash-logo">Mf game</h1>
+        <div class="loader"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Header / Balance Section -->
+        <header class="header">
+
+            <!-- Main Content Area -->
+            <div id="main-content">
+                <!-- Home View -->
+                <section id="home-view" class="view active">
+                    <div class="header-top">
+                        <div class="header-brand">
+                            <h2 class="game-title">Mf game</h2>
+                        </div>
+                        <div class="header-stats">
+                            <div class="balance-container">
+                                <span class="currency-icon">$</span>
+                                <h1 id="balance-display">0</h1>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="stats-row">
+                        <div class="stat-item clickable" id="daily-reward-btn">
+                            <span class="stat-label">Daily Reward</span>
+                            <span class="stat-value">🎁</span>
+                        </div>
+                        <div class="stat-item clickable" id="daily-give-btn">
+                            <span class="stat-label">Daily Give</span>
+                            <span class="stat-value">💰</span>
+                        </div>
+                        <div class="stat-item clickable" id="boosting-btn">
+                            <span class="stat-label">Boosting</span>
+                            <span class="stat-value">🚀</span>
+                        </div>
+                    </div>
+                    <main class="game-area">
+                        <button id="tap-button" class="tap-button">
+                            <div class="tap-outer-ring">
+                                <div class="tap-inner-circle">
+                                    <span class="dollar-symbol">$</span>
+                                </div>
+                            </div>
+                        </button>
+                    </main>
+
+                    <!-- Energy Bar -->
+                    <div class="energy-container">
+                        <div class="energy-info">
+                            <span>⚡ Energy</span>
+                            <span id="energy-text">1000 / 1000</span>
+                        </div>
+                        <div class="energy-bar-bg">
+                            <div id="energy-bar-fill" class="energy-bar-fill"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Task View -->
+                <section id="task-view" class="view">
+                    <h3 class="section-title">Tasks</h3>
+                    <div class="task-list">
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">📺</span>
+                                <div>
+                                    <p class="task-name">Watch YouTube Video</p>
+                                    <p class="task-reward">+100,000 $</p>
+                                </div>
+                            </div>
+                            <a href="https://www.youtube.com/watch?v=vscWaW3ZDXA" target="_blank">
+                                <button class="join-btn">Go</button>
+                            </a>
+                        </div>
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">📘</span>
+                                <div>
+                                    <p class="task-name">Follow on Facebook</p>
+                                    <p class="task-reward">+50,000 $</p>
+                                </div>
+                            </div>
+                            <button class="join-btn">Go</button>
+                        </div>
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">📸</span>
+                                <div>
+                                    <p class="task-name">Follow on Instagram</p>
+                                    <p class="task-reward">+50,000 $</p>
+                                </div>
+                            </div>
+                            <a href="https://www.instagram.com/facebook/?hl=en">
+                                <button class="join-btn">Go</button>
+                            </a>
+                        </div>
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">🎬</span>
+                                <div>
+                                    <p class="task-name">Watch Reels</p>
+                                    <p class="task-reward">+30,000 $</p>
+                                </div>
+                            </div>
+                            <button class="join-btn">Go</button>
+                        </div>
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">📌</span>
+                                <div>
+                                    <p class="task-name">Follow on Pinterest</p>
+                                    <p class="task-reward">+40,000 $</p>
+                                </div>
+                            </div>
+                            <button class="join-btn">Go</button>
+                        </div>
+                        <div class="task-card">
+                            <div class="task-info">
+                                <span class="task-icon">🐦</span>
+                                <div>
+                                    <p class="task-name">Follow on Twitter</p>
+                                    <p class="task-reward">+50,000 $</p>
+                                </div>
+                            </div>
+                            <button class="join-btn">Go</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Profile View -->
+                <section id="profile-view" class="view">
+                    <h3 class="section-title">Profile</h3>
+                    <div class="profile-card">
+                        <div class="user-avatar text-avatar">U</div>
+                        <p class="user-name">User Name</p>
+                    </div>
+
+                    <h4 class="sub-title">Friends</h4>
+                    <div class="friends-list">
+                        <div class="empty-state">
+                            <p>You haven't invited any friends yet</p>
+                            <button class="invite-btn">Invite Friends</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Footer / Navigation -->
+            <footer class="footer">
+                <nav class="nav-bar">
+                    <button class="nav-item active" data-view="home">
+                        <span class="nav-icon">🏠</span>
+                        <span class="nav-text">Home</span>
+                    </button>
+                    <button class="nav-item" data-view="task">
+                        <span class="nav-icon">⚡</span>
+                        <span class="nav-text">Tasks</span>
+                    </button>
+                    <button class="nav-item" data-view="profile">
+                        <span class="nav-icon">👤</span>
+                        <span class="nav-text">Profile</span>
+                    </button>
+                </nav>
+            </footer>
+    </div>
+
+    <!-- Daily Reward Modal -->
+    <div id="reward-modal" class="modal">
+        <div class="reward-container">
+            <div class="ribbon">
+                <span class="ribbon-text">Daily Reward</span>
+            </div>
+            <button class="close-modal">&times;</button>
+            <p class="reward-sub">Play every day and get additional bonuses</p>
+
+            <div class="reward-grid">
+                <div class="day-card claimed">
+                    <span class="day-num">Day 1</span>
+                    <div class="reward-icon-box">⭐</div>
+                    <span class="reward-amount">x200</span>
+                    <div class="check-mark">✔</div>
+                </div>
+                <div class="day-card claimed">
+                    <span class="day-num">Day 2</span>
+                    <div class="reward-icon-box">💎</div>
+                    <span class="reward-amount">x5</span>
+                    <div class="check-mark">✔</div>
+                </div>
+                <div class="day-card claimed">
+                    <span class="day-num">Day 3</span>
+                    <div class="reward-icon-box">🔍</div>
+                    <span class="reward-amount">x1</span>
+                    <div class="check-mark">✔</div>
+                </div>
+                <div class="day-card current">
+                    <span class="day-num">Day 4</span>
+                    <div class="reward-icon-box">💎</div>
+                    <span class="reward-amount">x10</span>
+                </div>
+                <div class="day-card locked">
+                    <span class="day-num">Day 5</span>
+                    <div class="reward-icon-box">🔍</div>
+                    <span class="reward-amount">x3</span>
+                    <div class="lock-icon">🔒</div>
+                </div>
+                <div class="day-card locked">
+                    <span class="day-num">Day 6</span>
+                    <div class="reward-icon-box">⭐</div>
+                    <span class="reward-amount">x500</span>
+                    <div class="lock-icon">🔒</div>
+                </div>
+                <div class="day-card big-reward locked">
+                    <span class="day-num">Day 7</span>
+                    <div class="reward-icon-box">🎁</div>
+                    <div class="lock-icon">🔒</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+
+</html>
